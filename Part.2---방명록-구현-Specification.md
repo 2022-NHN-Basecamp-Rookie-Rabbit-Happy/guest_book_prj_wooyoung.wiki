@@ -1,6 +1,14 @@
 ### 개요
 Part2의 `방명록` 구현하기
 
+### 환경
+- Spring Boot 2.6.2
+- Java 11
+- Thymeleaf
+- Lombok
+- JPA
+- Spring Boot Dev Tools
+
 ### Specification
 - 목록 화면  
 전체 목록을 페이징 처리해 조회 가능. 제목/내용/작성자 항목으로 검색 & 페이징 처리를 가능하게 함
